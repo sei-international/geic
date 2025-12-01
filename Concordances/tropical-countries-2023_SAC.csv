@@ -1,0 +1,123 @@
+country,fullyTropical,FAO_AreaCode
+Algeria,FALSE,4
+Angola,TRUE,7
+Antigua and Barbuda,TRUE,8
+Argentina,FALSE,9
+Aruba,TRUE,22
+Australia,FALSE,10
+Bahamas,FALSE,12
+Bangladesh,FALSE,16
+Barbados,TRUE,14
+Belize,TRUE,23
+Benin,TRUE,53
+Bolivia,FALSE,19
+Botswana,FALSE,20
+Brazil,FALSE,21
+British Virgin Islands,TRUE,239
+Burkina Faso,TRUE,233
+Burundi,TRUE,29
+Cambodia,TRUE,115
+Cameroon,TRUE,32
+Cape Verde,TRUE,35
+Central African Republic,TRUE,37
+Chad,TRUE,39
+Chile,FALSE,40
+China,FALSE,41
+Colombia,TRUE,44
+Comoros,TRUE,45
+Costa Rica,TRUE,48
+Cuba,TRUE,49
+Djibouti,TRUE,72
+Dominica,TRUE,55
+Dominican Republic,TRUE,56
+DR Congo,TRUE,250
+Ecuador,TRUE,58
+Egypt,FALSE,59
+El Salvador,TRUE,60
+Equatorial Guinea,TRUE,61
+Eritrea,TRUE,178
+Ethiopia,TRUE,238
+Fiji,TRUE,66
+French Guiana,TRUE,69
+Gabon,TRUE,74
+Gambia,TRUE,75
+Ghana,TRUE,81
+Grenada,TRUE,86
+Guadeloupe,TRUE,87
+Guatemala,TRUE,89
+Guinea,TRUE,90
+Guinea-Bissau,TRUE,175
+Guyana,TRUE,91
+Haiti,TRUE,93
+Honduras,TRUE,95
+India,FALSE,100
+Indonesia,TRUE,101
+Ivory Coast,TRUE,107
+Jamaica,TRUE,109
+Kenya,TRUE,114
+Kiribati,TRUE,83
+Laos,TRUE,120
+Liberia,TRUE,123
+Libya,FALSE,124
+Madagascar,FALSE,129
+Malawi,TRUE,130
+Malaysia,TRUE,131
+Maldives,TRUE,132
+Mali,TRUE,133
+Marshall Islands,TRUE,127
+Martinique,TRUE,135
+Mauritania,TRUE,136
+Mauritius,TRUE,137
+Mexico,FALSE,138
+Micronesia,TRUE,145
+Mozambique,FALSE,144
+Myanmar,FALSE,28
+Namibia,FALSE,147
+Nauru,TRUE,148
+Nicaragua,TRUE,157
+Niger,TRUE,158
+Nigeria,TRUE,159
+Oman,FALSE,221
+Palau,TRUE,180
+Panama,TRUE,166
+Papua New Guinea,TRUE,168
+Paraguay,FALSE,169
+Peru,TRUE,170
+Philippines,TRUE,171
+Republic of the Congo,TRUE,46
+Rwanda,TRUE,184
+Saint Kitts and Nevis,TRUE,188
+Saint Lucia,TRUE,189
+Saint Vincent and the Grenadines,TRUE,191
+Samoa,TRUE,244
+Sao Tome and Principe,TRUE,193
+Saudi Arabia,FALSE,194
+Senegal,TRUE,195
+Seychelles,TRUE,196
+Sierra Leone,TRUE,197
+Singapore,TRUE,200
+Solomon Islands,TRUE,25
+Somalia,TRUE,201
+South Africa,FALSE,202
+South Sudan,TRUE,277
+Sri Lanka,TRUE,38
+Sudan,TRUE,276
+Suriname,TRUE,207
+Taiwan,FALSE,214
+Tanzania,TRUE,215
+Thailand,TRUE,216
+Togo,TRUE,217
+Tonga,TRUE,219
+Trinidad and Tobago,TRUE,220
+Tuvalu,TRUE,227
+Uganda,TRUE,226
+United Arab Emirates,FALSE,225
+United States,FALSE,231
+United States Virgin Islands,TRUE,240
+Vanuatu,TRUE,155
+Venezuela,TRUE,236
+Vietnam,TRUE,237
+Western Sahara,FALSE,205
+Yemen,TRUE,249
+Zambia,TRUE,251
+Zimbabwe,FALSE,181
